@@ -1,0 +1,214 @@
+(footprint "NKD NX1612SA"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0ba79302-3815-4268-987f-e8630f72ff1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "NKD NX1612SA"
+		(at 0 3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1ab221df-e185-4402-a045-fe1152f389fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ndk.com/images/products/catalog/c_NX1612SA_e.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "715e4255-3791-4647-8dc4-83ca967501a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "NKD NX1612SA"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "687f7a32-6431-4a84-9ca4-f1667a6b95b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.8 -1.05)
+		(end -0.8 0.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1c96dd8-beb7-4ec5-9227-0c842a85fb42")
+	)
+	(fp_line
+		(start 0.65 -1.05)
+		(end -0.8 -1.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "477d67aa-3b62-4293-b50f-328f593d7c4c")
+	)
+	(fp_line
+		(start -0.9 -1.15)
+		(end -0.9 1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "22dd45e2-22cf-442c-8098-6ba077a8c292")
+	)
+	(fp_line
+		(start -0.9 1.05)
+		(end 0.9 1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "02f999b8-0785-433c-b9ec-df7d65d86100")
+	)
+	(fp_line
+		(start 0.9 -1.15)
+		(end -0.9 -1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1047b436-1bae-448e-9b09-0b987e8d8f8c")
+	)
+	(fp_line
+		(start 0.9 1.05)
+		(end 0.9 -1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "644be818-0a3f-4866-8e65-cffed855497b")
+	)
+	(fp_line
+		(start -0.6 0.75)
+		(end -0.6 -0.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4169c620-7a4b-469d-a66c-165b958bc555")
+	)
+	(fp_line
+		(start -0.3 -0.85)
+		(end -0.6 -0.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "52676695-0246-4d76-8c6f-936c8d00caa8")
+	)
+	(fp_line
+		(start -0.3 -0.85)
+		(end 0.6 -0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "adc67cad-2844-4e35-88d9-66ca78f9597b")
+	)
+	(fp_line
+		(start 0.6 -0.85)
+		(end 0.6 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d70b8968-8bcc-4e2d-a910-a1d4cf28fa76")
+	)
+	(fp_line
+		(start 0.6 0.75)
+		(end -0.6 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "783928c7-7933-4a8c-ab0c-ca0e4f64be9e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(uuid "74f91025-4676-4c49-bf0f-b0b3161aa6f7")
+		(effects
+			(font
+				(size 0.35 0.35)
+				(thickness 0.05)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.375 -0.525)
+		(size 0.65 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b5c3d701-0333-4c4b-b6c9-33fce8b04c34")
+	)
+	(pad "2" smd rect
+		(at -0.375 0.525)
+		(size 0.65 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6222913f-1b45-4f87-85d7-7ef7bfd3c3c2")
+	)
+	(pad "3" smd rect
+		(at 0.375 0.525)
+		(size 0.65 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "792aef1f-f51a-4642-8602-2a62576961ed")
+	)
+	(pad "4" smd rect
+		(at 0.375 -0.525)
+		(size 0.65 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "41408540-d970-4aa6-9d1f-80b13f0b0821")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D Models/NKD NX1612SA.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -180 90)
+		)
+	)
+)
